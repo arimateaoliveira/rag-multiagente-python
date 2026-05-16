@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+crewai
+ollama
+psycopg2-binary
+pgvector
+pdfplumber
+PyPDF2
+python-docx
+python-dotenv
+requests
+numpy
+spacy
